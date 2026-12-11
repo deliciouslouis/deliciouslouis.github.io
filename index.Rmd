@@ -15,8 +15,6 @@ header-includes:
 
 [Ultimate Conspiracy](posts/post5.html)
 
-[No Ghost Lemurs](posts/post1.html)
-
 [Drawings](posts/post4.html)
 
 ---
